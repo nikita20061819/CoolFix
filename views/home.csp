@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A1830">
+<title>Мастер Антон — Ремонт холодильников во Владимире</title>
+<meta name="description" content="Частный мастер Антон. Ремонт холодильников на дому во Владимире. Опыт 7+ лет, выезд в день обращения, честные цены и гарантия.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel = 'stylesheet' href="/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container header-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/>
+        </svg>
+      </span>
+      <span class="logo-text">
+        <strong>Мастер Антон</strong>
+        <small>Ремонт холодильников</small>
+      </span>
+    </a>
+
+    <a href="tel:+79692749804" class="header-phone">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"/>
+      </svg>
+      <span>+7 969 274-98-04</span>
+    </a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge">
+        <span class="dot" aria-hidden="true"></span>
+        Принимаю заявки сегодня
+      </div>
+
+      <h1>Частный мастер по ремонту холодильников <span class="accent">во Владимире</span></h1>
+
+      <p class="subtitle">
+        Меня зовут Антон. Приеду на дом в день обращения. Опыт более 7 лет.
+        Работаю сам на себя — поэтому делаю на совесть и с адекватными ценами.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="tel:+79692749804" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"/>
+          </svg>
+          Позвонить мастеру
+        </a>
+
+        <a href="https://vk.ru/tony_magnum" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/>
+          </svg>
+          Написать в VK
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://avatars.mds.yandex.net/get-ydo/3937212/2a000001a061817a5d3fa5070ee01ef165d7/diploma" alt="Мастер Антон — ремонт холодильников во Владимире" loading="eager">
+      <div class="float-card">
+        <strong>7+</strong>
+        <span>лет опыта<br>в ремонте</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section class="features section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-eyebrow">Преимущества</span>
+      <h2 class="section-title">Почему выбирают меня</h2>
+      <p class="section-lead">Работаю честно, приезжаю вовремя и называю цену до начала ремонта.</p>
+    </div>
+
+    <div class="features-grid">
+      <article class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2l3 6.3 6.9.9-5 4.9 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.9 6.9-.9L12 2z"/>
+          </svg>
+        </div>
+        <h3>7+ лет опыта</h3>
+        <p>Ремонтирую все популярные бренды: Atlant, Indesit, Samsung, Bosch, Liebherr и другие.</p>
+      </article>
+
+      <article class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <h3>Выезд по Владимиру</h3>
+        <p>Работаю в Ленинском, Октябрьском и Фрунзенском районах. Выезжаю за город.</p>
+      </article>
+
+      <article class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="6" width="20" height="13" rx="3"/>
+            <path d="M2 10h20"/>
+            <circle cx="17" cy="14.5" r="1.4"/>
+          </svg>
+        </div>
+        <h3>Честные цены</h3>
+        <p>Объясняю причину поломки и предлагаю оптимальное решение без навязывания лишнего.</p>
+      </article>
+
+      <article class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l8 3v6c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V6l8-3z"/>
+            <path d="M9 12l2.2 2.2L15.5 10"/>
+          </svg>
+        </div>
+        <h3>Гарантия</h3>
+        <p>Даю гарантию на выполненные работы и установленные запчасти. Работаю с 9:00 до 22:00.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-eyebrow">Услуги и цены</span>
+      <h2 class="section-title">Популярные услуги</h2>
+      <p class="section-lead">Стоимость зависит от модели и сложности — точную цену назову до начала работ.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card" data-reveal>
+        <span class="service-name">Диагностика холодильника</span>
+        <span class="service-price">от 150 ₽</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-name">Заправка фреоном</span>
+        <span class="service-price">от 1500 ₽</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-name">Замена компрессора</span>
+        <span class="service-price">от 3000 ₽</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-name">Замена уплотнителя дверцы</span>
+        <span class="service-price">от 1000 ₽</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-name">Ремонт электронного модуля</span>
+        <span class="service-price">от 1000 ₽</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-name">Ремонт морозилки</span>
+        <span class="service-price">от 2500 ₽</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-name">Установка и подключение</span>
+        <span class="service-price">от 500 ₽</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-name">Перевешивание дверцы</span>
+        <span class="service-price">от 500 ₽</span>
+      </div>
+    </div>
+
+    <p class="price-note">* Точную стоимость назову до начала работ. Никаких скрытых платежей — вы платите только за результат.</p>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="process section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-eyebrow">Как я работаю</span>
+      <h2 class="section-title">Три простых шага</h2>
+      <p class="section-lead">От звонка до готового холодильника — обычно в течение одного дня.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step" data-reveal>
+        <div class="step-number">1</div>
+        <h3>Вы звоните</h3>
+        <p>Описываете проблему по телефону, мы договариваемся о времени приезда.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-number">2</div>
+        <h3>Я приезжаю</h3>
+        <p>Провожу диагностику, называю точную стоимость ремонта и объясняю причину поломки.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="step-number">3</div>
+        <h3>Ремонтирую</h3>
+        <p>Выполняю работу при вас. Вы проверяете результат и получаете гарантию.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container footer-inner">
+    <h2>Холодильник сломался? Не беда!</h2>
+    <p>Звоните или пишите — буду рад помочь!</p>
+
+    <a href="tel:+79692749804" class="footer-phone">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"/>
+      </svg>
+      +7 969 274-98-04
+    </a>
+
+    <p class="footer-note">Работаю без выходных с 9:00 до 22:00</p>
+    <p class="footer-copy">© 2024 Мастер Антон. Частный мастер по ремонту холодильников во Владимире.</p>
+  </div>
+</footer>
+
+<!-- ================= MOBILE CALL ================= -->
+<a href="tel:+79692749804" class="mobile-call-btn">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"/>
+  </svg>
+  Позвонить мастеру
+</a>
+
+<script>
+  // Появление блоков при скролле
+  (function () {
+    var items = document.querySelectorAll('[data-reveal]');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+
+</body>
+</html>

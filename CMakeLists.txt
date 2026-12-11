@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.5)
-project(CoolFix2 CXX)
+project(CoolFix CXX)
 
 # Custom file extension configuration
 if(NOT DEFINED DEFAULT_SOURCE_EXTENSION)
