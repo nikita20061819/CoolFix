@@ -14,7 +14,6 @@
   --shadow-lg:0 40px 80px rgba(10,24,48,.18);
 }
 
-/* ============ RESET ============ */
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
@@ -27,7 +26,7 @@ img{max-width:100%;display:block}
 a{color:inherit}
 .container{width:100%;max-width:1160px;margin:0 auto;padding:0 22px}
 
-/* ============ HEADER ============ */
+
 header{
   position:sticky;top:0;z-index:100;
   background:rgba(255,255,255,.82);
@@ -53,6 +52,10 @@ header{
   font-size:10px;font-weight:700;letter-spacing:.16em;
   text-transform:uppercase;color:var(--muted);margin-top:2px;
 }
+
+/* --- Header actions (добавлено, чтобы кнопка и телефон не слипались) --- */
+.header-actions{display:flex;align-items:center;gap:12px}
+
 .header-phone{
   display:inline-flex;align-items:center;gap:9px;
   font-weight:800;font-size:16.5px;letter-spacing:-.01em;
@@ -63,7 +66,7 @@ header{
 .header-phone svg{width:17px;height:17px;color:var(--blue);flex:0 0 auto}
 .header-phone:hover{background:#DDE9FF;transform:translateY(-1px);box-shadow:var(--shadow-sm)}
 
-/* ============ HERO ============ */
+
 .hero{
   position:relative;overflow:hidden;isolation:isolate;
   background:var(--ink);color:#fff;
@@ -123,7 +126,7 @@ header{
 }
 .hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
 
-/* ============ BUTTONS ============ */
+
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:10px;
   padding:16px 28px;border-radius:14px;
@@ -145,7 +148,7 @@ header{
 .btn-ghost:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
 .btn:active{transform:translateY(0)}
 
-/* ============ HERO IMAGE ============ */
+
 .hero-image{position:relative;display:flex;justify-content:center}
 .hero-image::before{
   content:"";position:absolute;inset:-8% -6%;
@@ -173,7 +176,7 @@ header{
   50%{transform:translateY(-9px)}
 }
 
-/* ============ SECTIONS ============ */
+
 .section{padding:88px 0}
 .section-head{text-align:center;max-width:740px;margin:0 auto 52px}
 .section-eyebrow{
@@ -188,7 +191,7 @@ header{
 }
 .section-lead{margin-top:14px;color:var(--muted);font-size:17px}
 
-/* ============ FEATURES ============ */
+
 .features{background:#fff}
 .features-grid{
   display:grid;gap:22px;
@@ -231,7 +234,7 @@ header{
 }
 .feature-card p{font-size:15px;color:var(--muted);line-height:1.6}
 
-/* ============ SERVICES ============ */
+
 .services{background:var(--bg)}
 .services-grid{
   display:grid;gap:16px;
@@ -264,7 +267,7 @@ header{
   font-size:14px;color:var(--muted);
 }
 
-/* ============ PROCESS ============ */
+
 .process{background:#fff}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .step{
@@ -289,7 +292,6 @@ header{
 .step h3{font-size:19px;font-weight:800;margin-bottom:10px;color:var(--ink)}
 .step p{font-size:15px;color:var(--muted);line-height:1.6}
 
-/* ============ FOOTER ============ */
 footer{
   position:relative;overflow:hidden;isolation:isolate;
   background:var(--ink);color:#fff;
@@ -325,7 +327,6 @@ footer p{color:#AFC2E0;font-size:16px}
   font-size:12.5px;color:#7A8CA8;
 }
 
-/* ============ MOBILE CALL ============ */
 .mobile-call-btn{
   display:none;position:fixed;left:14px;right:14px;bottom:14px;z-index:1000;
   align-items:center;justify-content:center;gap:10px;
@@ -337,7 +338,7 @@ footer p{color:#AFC2E0;font-size:16px}
 }
 .mobile-call-btn svg{width:20px;height:20px}
 
-/* ============ REVEAL ============ */
+
 [data-reveal]{
   opacity:0;transform:translateY(26px);
   transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1);
@@ -350,7 +351,7 @@ footer p{color:#AFC2E0;font-size:16px}
 .steps > [data-reveal]:nth-child(2){transition-delay:.12s}
 .steps > [data-reveal]:nth-child(3){transition-delay:.24s}
 
-/* ============ RESPONSIVE ============ */
+
 @media (max-width:1024px){
   .hero-inner{gap:38px}
 }
@@ -371,6 +372,7 @@ footer p{color:#AFC2E0;font-size:16px}
 
 @media (max-width:640px){
   .header-phone{display:none}
+  .header-actions .btn{width:auto}
   .mobile-call-btn{display:flex}
   footer{padding:64px 0 110px}
   .logo-text strong{font-size:16px}
@@ -383,4 +385,103 @@ footer p{color:#AFC2E0;font-size:16px}
   html{scroll-behavior:auto}
   *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
   [data-reveal]{opacity:1;transform:none}
+}
+
+.form-select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d8dde6;
+  border-radius: 12px;
+  font: inherit;
+  background: #fbfcfe;
+  color: var(--ink);
+  cursor: pointer;
+  appearance: none;
+}
+
+/* ==========================================================================
+   Тост «Заявка отправлена» (появляется при /?success=1)
+   ========================================================================== */
+.success-toast {
+  position: fixed;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2000;
+  width: calc(100% - 32px);
+  max-width: 520px;
+  pointer-events: none;
+  animation: successToastIn .45s cubic-bezier(.2,.7,.2,1);
+}
+@keyframes successToastIn {
+  from { opacity: 0; transform: translate(-50%, -16px); }
+  to   { opacity: 1; transform: translate(-50%, 0); }
+}
+.success-toast[hidden] { display: none; }
+
+.success-toast__inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1.5px solid #C6F0D6;
+  box-shadow: 0 24px 48px rgba(10,24,48,.18), 0 4px 12px rgba(10,24,48,.06);
+  pointer-events: auto;
+}
+
+.success-toast__icon {
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #3DDC84, #22B368);
+  color: #fff;
+}
+.success-toast__icon svg { width: 18px; height: 18px; }
+
+.success-toast__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.success-toast__text strong {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -.01em;
+}
+.success-toast__text span {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.success-toast__close {
+  flex: 0 0 auto;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--muted);
+  padding: 2px 6px;
+  border-radius: 8px;
+  transition: background .2s, color .2s;
+}
+.success-toast__close:hover {
+  background: var(--ice);
+  color: var(--ink);
+}
+
+@media (max-width: 640px) {
+  .success-toast { top: 12px; }
+  .success-toast__inner { padding: 14px; border-radius: 14px; }
+  .success-toast__text strong { font-size: 14.5px; }
+  .success-toast__text span { font-size: 13px; }
 }

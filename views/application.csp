@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0A1830">
+    <title>Оставить заявку — Мастер Антон</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/form.css">
+</head>
+<body>
+
+    <header>
+      <div class="container header-inner">
+        <a href="/" class="logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <strong>Мастер Антон</strong>
+            <small>Ремонт холодильников</small>
+          </span>
+        </a>
+        <div class="header-actions">
+            <a href="/" class="btn btn-ghost">← На главную</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="form-hero">
+      <div class="container">
+        <span class="section-eyebrow">Заявка на ремонт</span>
+        <h1>Расскажите, что случилось с холодильником</h1>
+        <p>Заполните форму ниже — мастер Антон свяжется с вами в течение 15 минут и уточнит детали.</p>
+      </div>
+    </section>
+
+    <main class="form-page">
+      <div class="container">
+        <div class="form-layout">
+
+          <form class="app-form" action="/submit_application" method="POST" novalidate>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">
+                <span class="legend-num">1</span>
+                <span>Что случилось</span>
+              </legend>
+
+              <div class="form-row form-row-2">
+                <div class="form-field">
+                  <label for="service">Услуга <span class="req">*</span></label>
+                  <div class="select-wrap">
+                    <select id="service" name="service" required>
+                      <option value="" disabled selected>Выберите услугу…</option>
+                      <option value="Ремонт холодильника">Ремонт холодильника</option>
+                      <option value="Заправка фреоном">Заправка фреоном</option>
+                      <option value="Замена уплотнителя дверцы">Замена уплотнителя дверцы</option>
+                      <option value="Диагностика">Диагностика</option>
+                      <option value="Замена термостата">Замена термостата</option>
+                      <option value="Ремонт электронного модуля">Ремонт электронного модуля</option>
+                      <option value="Перевешивание дверцы">Перевешивание дверцы</option>
+                      <option value="Установка и подключение">Установка и подключение</option>
+                      <option value="Замена компрессора">Замена компрессора</option>
+                      <option value="Замена вентилятора">Замена вентилятора</option>
+                      <option value="Устранение засора">Устранение засора</option>
+                      <option value="Профилактика">Профилактика</option>
+                      <option value="Другое">Другое (опишу в сообщении)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="brand">Марка холодильника <span class="req">*</span></label>
+                  <div class="select-wrap">
+                    <select id="brand" name="brand" required>
+                      <option value="" disabled selected>Выберите марку…</option>
+                      <option value="Atlant">Atlant</option>
+                      <option value="Indesit">Indesit</option>
+                      <option value="Stinol">Stinol</option>
+                      <option value="Samsung">Samsung</option>
+                      <option value="Liebherr">Liebherr</option>
+                      <option value="Bosch">Bosch</option>
+                      <option value="Electrolux">Electrolux</option>
+                      <option value="Beko">Beko</option>
+                      <option value="Whirlpool">Whirlpool</option>
+                      <option value="Бирюса">Бирюса</option>
+                      <option value="Минск">Минск</option>
+                      <option value="Другая">Другая (напишу в сообщении)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Опишите проблему <span class="req">*</span></label>
+                <textarea id="message" name="message" rows="4" required
+                  placeholder="Что случилось: не морозит, шумит, течёт, не включается?.."></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">
+                <span class="legend-num">2</span>
+                <span>Как с вами связаться</span>
+              </legend>
+
+              <div class="form-field">
+                <label for="name">Ваше имя <span class="req">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required maxlength="50">
+              </div>
+
+              <div class="form-row form-row-2">
+                <div class="form-field">
+                  <label for="phone">Телефон</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" inputmode="tel">
+                </div>
+                <div class="form-field">
+                  <label for="vk">ВКонтакте</label>
+                  <input type="text" id="vk" name="vk" placeholder="vk.com/username или @username">
+                </div>
+              </div>
+
+              <p class="form-hint">Заполните хотя бы один способ связи — телефон или ВКонтакте.</p>
+            </fieldset>
+
+            <label class="consent">
+              <input type="checkbox" name="consent" required>
+              <span class="consent-box" aria-hidden="true"></span>
+              <span class="consent-text">
+                Согласен на обработку персональных данных
+              </span>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2 11 13"/>
+                <path d="M22 2 15 22l-4-9-9-4 20-7Z"/>
+              </svg>
+              Отправить заявку мастеру
+            </button>
+
+            <p class="form-footnote">Никакого спама — только по вашей заявке.</p>
+          </form>
+
+          <aside class="form-aside">
+            <div class="aside-card">
+              <h3>Нужна срочная помощь?</h3>
+              <p class="aside-sub">Позвоните — я отвечаю быстро.</p>
+              <a href="tel:+79692749804" class="aside-phone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/>
+                </svg>
+                +7 969 274-98-04
+              </a>
+            </div>
+
+            <div class="aside-benefits">
+              <h3>Почему мне доверяют</h3>
+              <ul>
+                <li>
+                  <span class="check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  </span>
+                  Перезваниваю в течение 15 минут
+                </li>
+                <li>
+                  <span class="check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  </span>
+                  Выезд в день обращения
+                </li>
+                <li>
+                  <span class="check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  </span>
+                  Гарантия на работы до 12 месяцев
+                </li>
+                <li>
+                  <span class="check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  </span>
+                  Ремонт на дому без вывоза техники
+                </li>
+              </ul>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <div id="error-toast" class="error-toast" hidden role="alert" aria-live="assertive">
+      <div class="error-toast__inner">
+        <span class="error-toast__icon" aria-hidden="true">!</span>
+        <div class="error-toast__text">
+          <strong>Проверьте форму</strong>
+          <span>Заполните все обязательные поля и укажите телефон или ВКонтакте.</span>
+        </div>
+        <button type="button" class="error-toast__close" aria-label="Закрыть">×</button>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        var items = document.querySelectorAll('[data-reveal]');
+        items.forEach(function (el) { el.classList.add('in'); });
+      })();
+
+      (function () {
+        var p = new URLSearchParams(location.search);
+        if (p.get('error') !== '1') return;
+        var t = document.getElementById('error-toast');
+        if (!t) return;
+        t.hidden = false;
+        t.querySelector('.error-toast__close').addEventListener('click', function () {
+          t.hidden = true;
+        });
+        if (history.replaceState) history.replaceState({}, '', location.pathname);
+      })();
+    </script>
+</body>
+</html>
